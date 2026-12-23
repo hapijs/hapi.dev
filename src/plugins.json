@@ -115,6 +115,11 @@
         "anchor": "automation",
         "modules": [
             {
+                "name": "@paymos/hapi",
+                "link": "https://paymos.io/docs/webhooks",
+                "description": "Crypto payments plugin for Hapi.js v21 with HMAC-SHA256 REST client, verified webhook routes, and RFC 9457 error responses"
+            },
+            {
                 "name": "apitraffic-hapi",
                 "link": "https://github.com/apitraffic/apitraffic-hapi",
                 "description": "Seamlessly integrate with over 240 external systems"
