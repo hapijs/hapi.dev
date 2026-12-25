@@ -136,6 +136,8 @@ start();
 
 这个方法接受一个参数, 这个参数可以是一个默认 strategy 的名字，或者与路由handler [auth options](#route-configuration) 同样格式的对象。
 
+默认认证策略适用于所有未显式配置认证的路由，包括调用 `server.auth.default()` _之前_ 添加的路由。
+
 ## 路由配置
 
 身份认证也可以在一个路由上通过 `options.auth` 参数进行配置。如果设置为 `false` 将会在路由上关闭身份验证。
